@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_dotenv/flutter_dotenv.dart';
+// import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_project_getx/config/responsive/main_responsive.dart';
-import 'package:flutter_project_getx/core/service/api_service.dart';
+// import 'package:flutter_project_getx/core/service/api_service.dart';
 import 'package:flutter_project_getx/core/service/auth_service.dart';
 import 'package:flutter_project_getx/core/service/local_service.dart';
-import 'package:flutter_project_getx/core/string/string_con.dart';
+// import 'package:flutter_project_getx/core/string/string_con.dart';
 import 'package:flutter_project_getx/modules/shop/home/models/home_model.dart';
 import 'package:flutter_project_getx/modules/shop/home/models/product_model.dart';
 import 'package:flutter_project_getx/modules/shop/home/view/home_view_medium.dart';
@@ -15,9 +15,9 @@ import 'package:pull_to_refresh/pull_to_refresh.dart';
 import '../../../../core/data/data.dart';
 
 class HomeController extends GetxController {
-  final urlGoogleMaps = dotenv.env['URL_GOOGLE_MAPS'];
+  // final urlGoogleMaps = dotenv.env['URL_GOOGLE_MAPS'];
 
-  ApiService get apiService => ApiService(baseUrl: urlGoogleMaps!);
+  // ApiService get apiService => ApiService(baseUrl: urlGoogleMaps!);
 
   final refreshController = RefreshController(initialRefresh: false).obs;
 
@@ -66,11 +66,11 @@ class HomeController extends GetxController {
 
   Future<void> loadingApiData() async {
     // Calling api with api service
-    productModels = await apiService.callApi<ProductModels>(
-      endpoint: PRODUCT,
-      body: {},
-      fromJson: (data) => ProductModels.fromJson(data),
-    );
+    // productModels = await apiService.callApi<ProductModels>(
+    //   endpoint: PRODUCT,
+    //   body: {},
+    //   fromJson: (data) => ProductModels.fromJson(data),
+    // );
 
     // Simple Calling api
     // var url = Uri.https('dummyjson.com', '/product/');

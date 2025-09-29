@@ -15,8 +15,8 @@ class PanoramaScene1 extends StatelessWidget {
           Panorama(
             hotspots: [
               Hotspot(
-                latitude: -10,
-                longitude: 220,
+                latitude: -15,
+                longitude: 230,
                 width: 60,
                 height: 60,
                 widget: AnimatedPulsingIcon(
